@@ -25,7 +25,7 @@ from telegram.ext import (
 
 # === Конфигурация ===
 TELEGRAM_TOKEN = "8316451286:AAHcqTvt4pJ_o0bvmbVqusmo58M3Qgd5n4c"
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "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"
 BOT_NAME = "Gugapiti"
 
 DEFAULT_MODEL = "openai/gpt-5-pro"
@@ -615,5 +615,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
